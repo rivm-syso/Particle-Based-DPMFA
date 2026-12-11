@@ -136,9 +136,9 @@ Note that the folder names are a combination of the type of TC the user chose (s
   
   - `My_output_files_Module_2_<type>__<datetimestamp>/` (empty for now, will be filled with files after running Module 2)
   
-  - `My_emission_factors_<type>__<datetimestamp>/` (empty for now, will be filled with files after running **Compute_Emission_Factors.py**)
+  - `My_emission_factors_<type>__<datetimestamp>/` (empty for now, will be filled with files after running **Cumulative_since_1950_emission_factors.py**)
   
-  - `My_emissions_per_capita_<type>__<datetimestamp>/` (empty for now, will be filled with files after running **Compute_Emission_per_capita.py**)
+  - `My_emissions_per_capita_<type>__<datetimestamp>/` (empty for now, will be filled with files after running **Cumulative_since_1950_emissions_per_capita.py**)
 
 - In the **Current working directory**:
   - `Metadata_Run_<timestamp>.xlsx` (the settings that were used to run Module 1)
