@@ -18,7 +18,7 @@ The configuration files in this repository allow the user to choose whether to r
   - dynamic or static
   - with size-dependent or -independent transfer coefficients
 
- 
+<br> 
 
 ### Dependencies
 
@@ -31,7 +31,7 @@ This repository was developed as part of a collaboration between Wageningen Univ
 
 The repository includes components derived from external code originally also distributed under the Creative Commons Attribution-NonCommercial-ShareAlike (CC BY-NC-SA) license in the plastic-dpmfa repository: https://github.com/empa-tsl/plastic-dpmfa/tree/master.
 
-
+<br> 
 
 ## Model description
 The modelling workflow is organised into two modules:
@@ -54,6 +54,7 @@ Module 2 acts as a post-processing step on the Module 1 results. It computes how
 
 In this repository a default set of source-target combinations is provided in the file "Standard_source_target_combinations.xlsx". The script "First_find_routes_for_standard_source_target_combinations.py" identifies all possible routes (chains of connected compartments) between these standard source–target pairs. It uses the file "FromTo.pkl" (generated in Module 1) and stores the results in the file "Computed_routes_for_source_target_combinations.pkl". This precomputation avoids repeatedly recalculating routes and improves efficiency. Next, the script "Mass_contributions_in_target_compartments_Module_2.py" calculates the mass contributions for the user-defined source–target pairs. It uses mass flow data from Module 1, stored in the files "LoggedTotalOutflows.pkl" and "TransferCoefficients.pkl", and reuses previously computed routes where available.
 
+<br> 
 
 ## Computational environment
 
@@ -63,8 +64,11 @@ conda env create -f wurivm_model.yml
 
 conda activate wurivm_model
 
+<br> 
 
 ## Running the model (modules 1 & 2)
+
+<br> 
 
 ### Step 1
 Set configurations in:
@@ -72,6 +76,7 @@ Set configurations in:
   - **Config_Module_2.py**
   - **Config_set_output_base_directory.py**
 
+<br> 
 
 ### Step 2
 Execute **Run_Module_1.py**.
@@ -162,6 +167,8 @@ Note that the folder names are a combination of the type of TC the user chose (s
 
 *This repository contains the `TC_triangular_params.csv` that was used in the computations in the study presented in Mellink et al. (in press). A new `TC_triangular_params.csv` will not be created as long as you keep this file in your current working directory. If you remove it from your current working directory and then run **Run_Module_1.py**, then new size-dependent TCs will be generated and a new `TC_triangular_params.csv` will be created. 
 
+<br> 
+
 ### Step 3
 Execute **Plot_Module_1.py**. 
 
@@ -183,6 +190,7 @@ After running **Plot_Module_1.py** the following files are created:
       - `TimeSeries_MASS_in_STOCKS_<reg>_<mat>.pdf`
       - `TimeSeries_MASS_in_SINKS_<reg>_<mat>.pdf`
 
+<br> 
 
 ### Step 4
 Execute **Run_Module_2.py**
@@ -212,6 +220,7 @@ After running **Run_Module_2.py** the following files are created:
   - `M2_2_printing_statements.txt` (contains logs)
   - `Computed_routes_for_source_target_combinations.pkl`
 
+<br> 
 
 ### Step 5
 Execute **Plot_Module_2.py**. 
@@ -238,6 +247,7 @@ After running **Plot_Module_2.py** the following files are created:
       - `MassContr_grouped_by_IU_EoL_Mod_2.pkl`
       - `MassContr_grouped_by_Micro_Macro_Mod_2.pkl`
 
+<br> 
 
 ### Step 6
 Execute **Cumulative_since_1950_emission_factors.py**.
@@ -258,6 +268,7 @@ After running **Cumulative_since_1950_emission_factors.py** the following files 
   - `My_emission_factors_<type>__<timestamp>/`
     - `Cumulative_emission_factors_since_1950.xlsx`
 
+<br> 
 
 ### Step 7
 
@@ -277,6 +288,7 @@ After running **Cumulative_since_1950_emissions_per_capita.py**, the following f
   - `My_emissions_per_capita_<type>__<timestamp>/`
     - `Cumulative_emissions_per_capita_since_1950.xlsx`
 
+<br> 
 
 ### Step 8
 
@@ -291,6 +303,7 @@ Running **Get_polymer_specific_emissions.py** requires the following files:
 After running **Get_polymer_specific_emissions.py**, the following file is created:
 - `MassContributionsInTargets_Module_2_by_polymer.pkl`
 
+<br> 
 
 ### Compare the outcome between a model scenario with size-dependent TCs with a scenario with non-size-dependent TCs
 
