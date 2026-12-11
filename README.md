@@ -125,10 +125,10 @@ Note that the folder names are a combination of the type of TC the user chose (s
       - `Stocks.pkl`
       - `TransferCoefficients.pkl`
       
-  - `My_size_dependent_TCs__<datetimestamp>/` (only filled with folders and files for SDTC runs and when there was no TC_triangular_params.csv yet in the current working directory)
+  - `My_size_dependent_TCs__<datetimestamp>/` (only filled with folders and files for SDTC runs, this folder is not created when a NSDTC run is executed)
     - `TC boxplots/`
     - `TC histograms/`
-    - `TC_triangular_params_<datetimestamp>.csv` (only created i)
+    - `TC_triangular_params_<datetimestamp>.csv`
     - `TC_value_statistics_<datetimestamp>.csv`
     - `TC vs CO scatter plots/`
   
