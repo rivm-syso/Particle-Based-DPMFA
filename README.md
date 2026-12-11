@@ -2,7 +2,7 @@
 This repository contains the scripts and input data used to run the particle-based dynamic probabilistic material flow analysis (PB-DPMFA) model described in Modelling Environmental Plastic Emissions: A Particle-based Approach to Dynamic Probabilistic Material Flow Analysis (Mellink et al., in press). Further methodological details are available in the paper and its Supplementary Information.
 
 
-# A short theory
+### A short theory
 Material flow analysis (MFA) quantifies how much material mass enters a defined system, moves between its compartments, and accumulates or leaves the system. 
 
 A probabilistic MFA represents uncertain and variable inputs, such as external material inflows and transfer coefficients, using probability distributions. In a Monte Carlo simulation, the model repeatedly samples from these distributions and recalculates the mass flows.
