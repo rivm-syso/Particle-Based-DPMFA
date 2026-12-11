@@ -75,6 +75,8 @@ Set configurations in:
 Execute **Run_Module_1.py**.
 
 Running **Run_Module_1.py** requires the following files in the current working directory:
+  - `Config_Module_1.py`
+  - `Config_set_output_base_directory.py`
   - `Main_input_SDTC.xlsx` (for runs with size-dependent transfer coefficients)
   - `Main_input_NSDTC.xlsx` (for runs non-size-dependent transfer coefficients)
   - `Raw_data_particle_sizes.xlsx`
