@@ -16,7 +16,7 @@ The particle-based approach that we introduced extends conventional DPMFA modell
 The configuration files in this repository allow the user to choose whether to run the MFA
   - deterministic or probabilistic
   - dynamic or static
-  - with size-dependent or -independent transfer coefficients
+  - with size-dependent or non-size-dependent ("traditional") transfer coefficients
 
 <br>
 
