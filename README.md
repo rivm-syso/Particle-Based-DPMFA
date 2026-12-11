@@ -148,7 +148,7 @@ Note that the folder names are a combination of the type of TC the user chose (s
   - `M1_3_printing_statements.txt` (contains logs)
   - `M1_4_printing_statements.txt` (contains logs)
   - `M1_5_printing_statements.txt` (contains logs)
-  - `TC_triangular_params.csv` (is created when SDTCs are enabled and this file is missing. Later SDTC runs reuse it.)
+  - `TC_triangular_params.csv` (is created during an SDTC run, unless this file already exists in the current working directory, then it is reused)*
   - Particle size distribution pickle files such as:
     - `Exp_distr_textile_wear.pkl`
     - `CDF_tyre_wear.pkl`
@@ -156,6 +156,7 @@ Note that the folder names are a combination of the type of TC the user chose (s
     - `KDE_textile_washing.pkl`
     - `KDE_paint_weathering.pkl`
 
+*This repository contains the `TC_triangular_params.csv` that was used in the computations in the study presented in Mellink et al. (in press). A new `TC_triangular_params.csv` will not be created as long as you keep this file in your current working directory. If you remove it from your current working directory and then run **Run_Module_1.py**, then new size-dependent TCs will be generated and a new `TC_triangular_params.csv` will be created. 
 
 ### Step 3
 Execute **Plot_Module_1.py**. 
