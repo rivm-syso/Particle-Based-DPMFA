@@ -75,7 +75,7 @@ Execute **Run_Module_1.py**.
 
 Running **Run_Module_1.py** requires the following files in the current working directory:
   - `Main_input_SDTC.xlsx` (for runs with size-dependent transfer coefficients)
-  - `Main_input_NSDTC.xlsx` (for runs without size-dependent transfer coefficients)
+  - `Main_input_NSDTC.xlsx` (for runs non-size-dependent transfer coefficients)
   - `Raw_data_particle_sizes.xlsx`
   - `Input_for_size_dependent_TCs.xlsx`
   - `Plastic_polymer_density_distributions.xlsx`
