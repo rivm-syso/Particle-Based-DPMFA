@@ -240,7 +240,7 @@ After running **Plot_Module_2.py** the following files are created:
 ### Step 6
 Execute **Cumulative_since_1950_emission_factors.py**.
 
-Running **Compute_Emission_Factors.py** requires the following files:
+Running **Cumulative_since_1950_emission_factors.py** requires the following files:
   - `Config_Module_2.py` 
   - `Config_set_output_base_directory.py`
   - `Metadata_Run_<timestamp>.xlsx`
@@ -252,7 +252,7 @@ Running **Compute_Emission_Factors.py** requires the following files:
     - `Module_2_pickle_files/`
       - `MassContributionsInTargets_Module_2.pkl`
 
-After running **Compute_Emission_Factors.py** the following files are created:
+After running **Cumulative_since_1950_emission_factors.py** the following files are created:
   - `My_emission_factors_<type>__<timestamp>/`
     - `Cumulative_emission_factors_since_1950.xlsx`
 
